@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Musica</title>
+
+    <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=ckEPlrX_3WXpz-BW0VT21Qs_e3wAZbrZ0RC5X32yDEQoqp3kssbyeRzRpB4-wzgYLxyvr8tsxdOmLUmBJ5XdJXhA-LWVWR1yCBi_uEGTyrdVTkGPjW4eD_MONuOsFW9FkjU_nnEM6Z0PohL2amB6Dsw9cB3G0Z9xaQKc_M5wAQl3We71d10Lf3lD-4PnRCFr" charset="UTF-8"></script><style>
+        body {
+            background-color: pink;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* Marquesina con CSS */
+        .marquesina {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+
+        .marquesina h1 {
+            display: inline-block;
+            padding-left: 100%;
+            animation: mover 8s linear infinite;
+        }
+
+        @keyframes mover {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        table {
+            margin: auto;
+            background-color: white;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        /* Efecto hover en imágenes */
+        img {
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-radius: 10px;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px black;
+        }
+
+        /* Botón inicio */
+        .inicio {
+            margin: 20px;
+        }
+
+        .inicio a {
+            text-decoration: none;
+            background-color: black;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+
+        .inicio a:hover {
+            background-color: gray;
+        }
+
+        section {
+            margin: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Botón inicio -->
+    <div class="inicio">
+        <a href="INDEX.html">Inicio</a>
+    </div>
+
+    <!-- Marquesina moderna -->
+    <div class="marquesina">
+        <h1>Mi música 🎵</h1>
+    </div>
+
+    <table border="1">
+        <tr>
+            <td><a href="#coqueta">Coqueta</a></td>
+            <td><a href="#si">Di que si</a></td>
+            <td><a href="#mojabi">Mojabi ghost</a></td>
+            <td><a href="#piensalo">Piensalo</a></td>
+            <td><a href="#inmortal">Inmortal</a></td>
+        </tr>
+        <tr>
+            <td><img width="200" height="200" src="https://images.genius.com/b3b789dc398d3771dc2f2d91b3b8817b.1000x1000x1.png"></td>
+            <td><img width="200" height="200" src="https://i.scdn.co/image/ab67616d0000b27393f22df3a57e741ab5cbfddc"></td>
+            <td><img width="200" height="200" src="https://i.scdn.co/image/ab67616d0000b273f885fb64a381318a1c9c14e4"></td>
+            <td><img width="200" height="200" src="https://i.ytimg.com/vi/OEpuzgbEw2Q/maxresdefault.jpg"></td>
+            <td><img width="200" height="200" src="https://i.scdn.co/image/ab67616d0000b2735d685a783f5c6b5653ebb713"></td>
+        </tr>
+    </table>
+
+    <h2>Resumen</h2>
+
+    <section id="coqueta">
+        <h3>Coqueta</h3>
+        <pre>
+El protagonista expresa nostalgia, pasión y confusión...
+Fecha: 19 de diciembre de 2024
+Álbum: Mala Mía
+        </pre>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/nNUiVCKu_9Y?si=FnGrCJYGuxp5nGtN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <section id="si">
+        <h3>Di que si</h3>
+        <pre>
+Mensaje romántico y esperanzador...
+Fecha: 2023
+Álbum: El Comienzo
+        </pre>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jJAo2cn1IC0?si=Qx7vggE0Q-u71bcp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <section id="mojabi">
+        <h3>Mojabi ghost</h3>
+        <pre>
+Habla de superar una relación pasada...
+Álbum: DATA
+Fecha: 29 de junio de 2023
+        </pre>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/O1wUdB7MQbI?si=wF_gEp66CjSgDZdt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <section id="piensalo">
+        <h3>Piensalo</h3>
+        <pre>
+Relación con dolor y sentimientos...
+Álbum: $ad Boyz 4 Life II
+Fecha: 5 de octubre de 2023
+        </pre>
+    </section>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/p-jvK8SOoF8?si=eyYwIKEg5smsomhR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <section id="inmortal">
+        <h3>Inmortal</h3>
+        <pre>
+Mentalidad fuerte y éxito...
+Álbum: Pa Las Baby’s y Belikeada
+Fecha: 20 de octubre de 2023
+        </pre>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FsR1UpYECmY?si=nveSHQ4OOLD0ta84" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+</body>
+</html>			
+	
+	
